@@ -1,0 +1,4 @@
+project_id = "open-door"
+
+[functions.open-door]
+verify_jwt = false
