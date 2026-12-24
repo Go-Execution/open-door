@@ -75,8 +75,7 @@ main > section:focus, main:focus { outline: none; }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.4rem; width: min(100% - clamp(3rem, 8.4vw, 8rem), 1450px); height: 87px; margin-inline: auto; transition: height .32s var(--ease); }
 .site-header.scrolled .nav-inner { height: 72px; }
 .brand { display: inline-flex; gap: .67rem; align-items: center; width: fit-content; text-align: left; }
-.brand-mark { width: 32px; height: 40px; color: var(--gold-light); flex: none; }
-.scrolled .brand-mark { color: var(--olive); }
+.brand-mark { width: 54px; height: 54px; object-fit: contain; flex: none; }
 .brand-name { display: block; font: 400 1.83rem/.92 var(--font-serif); white-space: nowrap; }
 .brand-subtitle { display: block; margin-top: .36rem; font-size: .49rem; font-weight: 740; letter-spacing: .09em; text-transform: uppercase; white-space: nowrap; }
 .desktop-nav { display: flex; align-items: center; gap: clamp(1rem, 2.08vw, 2.4rem); }
@@ -346,7 +345,7 @@ main > section:focus, main:focus { outline: none; }
   .eyebrow { font-size: .61rem; gap: 8px; margin-bottom: 1.05rem; }
   .eyebrow > span { flex-basis: 20px; }
   .brand-name { font-size: 1.64rem; }
-  .brand-mark { width: 28px; }
+  .brand-mark { width: 45px; height: 45px; }
   .brand-subtitle { font-size: .45rem; }
   .hero { min-height: max(650px, 88svh); }
   .hero-inner { padding-top: 104px; }

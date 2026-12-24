@@ -21,7 +21,7 @@ function DoorMark({ className }: { className?: string }) {
 function Brand({ onClick }: { onClick?: () => void }) {
   return (
     <a className="brand" href="#home" aria-label={organization} onClick={onClick}>
-      <DoorMark className="brand-mark" />
+      <img className="brand-mark" src="/images/open-door-logo.webp" alt="" width="192" height="192" />
       <span><span className="brand-name">The Open Door</span><span className="brand-subtitle">Re-entry &amp; Workforce Academy</span></span>
     </a>
   )
